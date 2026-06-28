@@ -78,3 +78,13 @@ wwwroot/         CSS, JS, изображения
 ## Лицензия
 
 Учебный проект. Свободное использование.
+
+<img width="1898" height="991" alt="image" src="https://github.com/user-attachments/assets/8205b3a8-0aa2-4db1-a8eb-cc2dc9a1098d" />
+
+<img width="1915" height="1080" alt="image" src="https://github.com/user-attachments/assets/e5b72a37-e8b7-4651-bb5c-879d6736e638" />
+<img width="1897" height="1009" alt="image" src="https://github.com/user-attachments/assets/62d3bf0e-1c18-4746-94ee-69deac0f6382" />
+<img width="985" height="791" alt="image" src="https://github.com/user-attachments/assets/299f77c1-ab87-4bfe-ac27-1c2d7347f458" />
+
+
+
+
